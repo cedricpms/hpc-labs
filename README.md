@@ -4,6 +4,12 @@ Browser labs for the Senior HPC Curriculum. Each folder is one KillerCoda scenar
 
 | Scenario | Track |
 |---|---|
+| shell-01-text-tools | 00 Syntax & Tooling |
+| linux-01-admin | 01 Linux Foundations |
+| git-01-incidents | 02 Git & GitHub |
+| terraform-01-local | 03 Terraform |
+| ansible-01-deploy | 04 Ansible |
+| packer-01-docker | 03 Terraform (Packer) |
 | slurm-01-single-node | 05 Warewulf + Slurm |
 | slurm-02-accounting-qos | 05 Warewulf + Slurm |
 | monitoring-01-node-exporter | 06 Monitoring |

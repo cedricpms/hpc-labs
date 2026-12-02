@@ -1,0 +1,34 @@
+{
+  "title": "Git 01: conflicts, leaked secrets and a bisect hunt",
+  "description": "Resolve a slurm.conf merge conflict, purge a munge key from history, and find a regression with git bisect run.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Two admins, one slurm.conf",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      },
+      {
+        "title": "I committed the munge key",
+        "text": "step2/text.md",
+        "verify": "step2/verify.sh"
+      },
+      {
+        "title": "Which commit broke the CPU count?",
+        "text": "step3/text.md",
+        "verify": "step3/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
